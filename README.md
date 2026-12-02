@@ -1,16 +1,20 @@
-## Hi there 👋
+# Abdoulaye DIENG
 
-<!--
-**Ablaye-g1tb/Ablaye-g1tb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist et Data Engineer basé à Dakar. Je construis des pipelines de données fiables et des modèles qui aident à décider : scoring, prévision, tableaux de bord.
 
-Here are some ideas to get you started:
+Diplômé (soutenance en janvier 2027) du Master Modélisation, Statistique et Informatique de l'Université Cheikh Anta Diop de Dakar. Stage de Data Scientist dans le secteur de l'énergie : centralisation de seize ans de données dans PostgreSQL, automatisation avec dbt et Airflow, prévision des ventes d'électricité.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+
+- **[Scoring crédit](https://github.com/Ablaye-g1tb/scoring-credit)** · [démo en ligne](https://scoring-credit-dieng.streamlit.app/) : probabilité de défaut pour des clients à historique bancaire limité, grille de score et seuil optimisé selon la rentabilité. Gini 0,54, taux de défaut ramené de 8,1 % à 5,4 %.
+- **[Campagne marketing](https://github.com/Ablaye-g1tb/marketing-campaign-m)** : prédiction de la réponse à une campagne, pipeline scikit-learn, AUC 0,90, déployé avec FastAPI et Streamlit.
+- **[Assurance véhicule](https://github.com/Ablaye-g1tb/assurance-vehicule-ml)** : scoring de souscription sur 381 109 clients, gestion du déséquilibre des classes, AUC 0,83.
+- **[Irrigation intelligente](https://github.com/Ablaye-g1tb/irrigation-intelligente-vallee-fleuve-senegal)** : recommandation d'irrigation par machine learning pour la vallée du fleuve Sénégal.
+
+## Outils
+
+Python (pandas, scikit-learn, LightGBM, XGBoost) · SQL et PostgreSQL · dbt · Airflow · Docker · Streamlit · FastAPI · Power BI · Git
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/abdoulaye-dieng-640935270) · ablaye4dieng@gmail.com
