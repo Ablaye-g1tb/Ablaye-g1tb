@@ -2,7 +2,7 @@
 
 Data Scientist et Data Engineer basé à Dakar. Je construis des pipelines de données fiables et des modèles qui aident à décider : scoring, prévision, tableaux de bord.
 
-Diplômé (soutenance en janvier 2027) du Master Modélisation, Statistique et Informatique de l'Université Cheikh Anta Diop de Dakar. Stage de Data Scientist dans le secteur de l'énergie : centralisation de seize ans de données dans PostgreSQL, automatisation avec dbt et Airflow, prévision des ventes d'électricité.
+Diplômé (soutenance en janvier 2027) du Master Modélisation Statistique et Informatique de l'Université Cheikh Anta Diop de Dakar. Stage de Data Scientist dans le secteur de l'énergie : centralisation de seize ans de données dans PostgreSQL, automatisation avec dbt et Airflow, prévision des ventes d'électricité.
 
 ## Projets
 
