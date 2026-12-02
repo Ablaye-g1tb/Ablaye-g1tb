@@ -13,7 +13,7 @@ Data Scientist et Data Engineer basé à Dakar. Je construis des pipelines de do
 
 ## Outils
 
-Python (pandas, scikit-learn, LightGBM, XGBoost) · SQL et PostgreSQL · dbt · Airflow · Docker · Streamlit · FastAPI · Power BI · Git
+Python (pandas, scikit-learn, LightGBM, XGBoost, TensorFlow/Keras) · SQL et PostgreSQL · dbt · Airflow · Docker · Streamlit · FastAPI · Power BI · Git
 
 ## Contact
 
